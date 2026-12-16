@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cold War in four places</title>
+<script src="https://worldrewind.com/widget.js" defer></script>
+<style>
+  body { margin: 0; font: 19px/1.6 Georgia, serif; }
+  .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 32px; max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+  .steps section { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; }
+  .sticky { position: sticky; top: 5vh; align-self: start; }
+  @media (max-width: 760px) { .wrap { grid-template-columns: 1fr; } .sticky { top: 0; z-index: 1; background: #fff; } .sticky iframe { height: 50vh !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="steps">
+    <section data-year="1948" data-lat="52.5" data-lon="13.4" data-zoom="3"><h2>Berlin, 1948</h2><p>The airlift keeps West Berlin alive.</p></section>
+    <section data-year="1950" data-lat="38" data-lon="127.5" data-zoom="3.5"><h2>Korea, 1950</h2><p>The Cold War turns hot.</p></section>
+    <section data-year="1962" data-lat="22" data-lon="-80" data-zoom="3"><h2>Cuba, 1962</h2><p>Thirteen days on the edge.</p></section>
+    <section data-year="1989" data-lat="52.5" data-lon="13.4" data-zoom="3" data-story="berlin-1989"><h2>Berlin, 1989</h2><p>The Wall comes down.</p></section>
+  </div>
+  <div class="sticky">
+    <world-rewind year="1948" lat="52.5" lon="13.4" zoom="3" height="min(85vh, 760px)" timeline="off">
+      <a href="https://worldrewind.com/?y=1948&ll=52.5,13.4">The Cold War on WorldRewind</a>
+    </world-rewind>
+  </div>
+</div>
+<script>
+  const globe = document.querySelector("world-rewind");
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      const d = e.target.dataset;
+      globe.close();
+      globe.go({ year: +d.year, lat: +d.lat, lon: +d.lon, zoom: +d.zoom });
+      if (d.story) setTimeout(() => globe.open(d.story), 1200);
+    }
+  }, { threshold: 0.6 });
+  document.querySelectorAll(".steps section").forEach(s => io.observe(s));
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "worldrewind-embed",
+  "version": "1.0.0",
+  "description": "Interactive history globe for any web page: the <world-rewind> web component shows the borders, maps and stories of any year from WorldRewind",
+  "main": "widget.js",
+  "files": ["widget.js", "README.md", "LICENSE"],
+  "keywords": ["history", "map", "globe", "historical-maps", "web-component", "embed", "education", "timeline", "geography"],
+  "homepage": "https://worldrewind.com/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/patrickfreyer/worldrewind-embed.git" },
+  "license": "MIT"
+}
