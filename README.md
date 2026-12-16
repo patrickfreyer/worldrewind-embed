@@ -4,7 +4,7 @@ Put an interactive history globe on any web page with one line. Pick a year and 
 globe, move the timeline through five-year windows, see the borders of the time and open short stories with
 pictures and film from the period. Free, no API key, no sign-up.
 
-![The WorldRewind globe embedded on a page, showing the map of Europe in 1914](docs/globe-europe-1914.png)
+![The WorldRewind globe turning through the years, from 1775 to 1989, with the borders and stories of each period](docs/globe-through-the-years.gif)
 
 Live demo and full docs: **https://worldrewind.com/developers** (Markdown for AI tools:
 https://worldrewind.com/developers.md)
@@ -45,6 +45,12 @@ Find ids instead of guessing them:
 
 - Stories: `https://worldrewind.com/.well-known/search?q=berlin+wall` (Markdown, with story ids)
 - Maps by year: `https://worldrewind.com/maps.json` (`slug`, `title`, `year`, `region`, `image`, `images`)
+
+## Maps by year on the globe
+
+![The map of Europe in 1914 drawn on the globe, with the empires and capitals of the time](docs/globe-europe-1914.png)
+
+Set `map="europe-1914"` (any slug from `maps.json`) and the globe turns and zooms to that map in its own years.
 
 ## Steer it from your page
 
