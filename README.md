@@ -95,6 +95,8 @@ stories and maps rather than copying them, so readers get the latest version and
 Pictures come from Wikimedia Commons, each with its own author and licence, shown in the story card. WorldRewind is
 independent and not affiliated with Wikipedia or the Wikimedia Foundation.
 
+Borders: [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0). Coastlines: Natural Earth.
+
 The code in this repository (the element and the examples) is MIT licensed. The globe, stories and maps it shows are
 served by worldrewind.com and are not part of this licence.
 
