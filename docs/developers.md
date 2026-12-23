@@ -102,9 +102,10 @@ addEventListener("message", e => {
 
 ## Finding stories and places
 
-- Search: https://worldrewind.com/.well-known/search?q=berlin+wall returns matching stories (with their ids) and maps as Markdown
+- Search: https://worldrewind.com/search.md?q=berlin+wall returns matching stories (with their ids) and maps as Markdown
 - Every story with its own page is listed in https://worldrewind.com/llms.txt; the full text of each is in https://worldrewind.com/llms-full.txt
 - A story on the full globe: https://worldrewind.com/?e=<story id>. A year turned to a place: https://worldrewind.com/?y=<year>&ll=<lat>,<lon>
+- Source and examples on GitHub: https://github.com/patrickfreyer/worldrewind-embed
 - MCP server for AI assistants: https://worldrewind.com/mcp (see https://worldrewind.com/claude)
 
 ## Questions
@@ -123,7 +124,7 @@ Inside an embed, the card offers to research it on WorldRewind, which opens in a
 
 ### How do I find a story id or a map name
 
-Search the stories at https://worldrewind.com/.well-known/search?q=your+words (plain text results, story ids included). Every map by year is listed in https://worldrewind.com/maps.json with its name, year and pictures.
+Search the stories at https://worldrewind.com/search.md?q=your+words (plain text results, story ids included). Every map by year is listed in https://worldrewind.com/maps.json with its name, year and pictures.
 
 ### Can I copy the stories or maps into my site
 

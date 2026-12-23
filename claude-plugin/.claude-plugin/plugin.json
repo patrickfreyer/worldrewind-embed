@@ -1,0 +1,22 @@
+{
+  "name": "worldrewind",
+  "displayName": "WorldRewind",
+  "version": "1.1.0",
+  "description": "Rewind any place to any decade: the WorldRewind globe, history stories with pictures, and maps by year, right inside Claude",
+  "author": {
+    "name": "WorldRewind",
+    "url": "https://worldrewind.com"
+  },
+  "homepage": "https://worldrewind.com/claude",
+  "privacyPolicyUrl": "https://worldrewind.com/privacy",
+  "repository": "https://github.com/patrickfreyer/worldrewind-embed",
+  "keywords": [
+    "history",
+    "maps",
+    "education",
+    "geography",
+    "timeline"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

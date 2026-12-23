@@ -1,0 +1,15 @@
+{
+  "name": "worldrewind",
+  "owner": { "name": "WorldRewind", "url": "https://worldrewind.com" },
+  "metadata": { "description": "WorldRewind, an interactive atlas of world history, for Claude" },
+  "plugins": [
+    {
+      "name": "worldrewind",
+      "source": "./claude-plugin",
+      "description": "Rewind any place to any decade: the WorldRewind globe, history stories with pictures, and maps by year, right inside Claude",
+      "version": "1.1.0",
+      "category": "education",
+      "homepage": "https://worldrewind.com/claude"
+    }
+  ]
+}
