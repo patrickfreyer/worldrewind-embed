@@ -43,7 +43,7 @@ Only an iframe allowed (Notion, a course platform, a CMS)? Use the embed address
 
 Find ids instead of guessing them:
 
-- Stories: `https://worldrewind.com/.well-known/search?q=berlin+wall` (Markdown, with story ids)
+- Stories: `https://worldrewind.com/search.md?q=berlin+wall` (Markdown, with story ids)
 - Maps by year: `https://worldrewind.com/maps.json` (`slug`, `title`, `year`, `region`, `image`, `images`)
 
 ## Maps by year on the globe
@@ -87,6 +87,18 @@ With a plain iframe, send `{ type: "worldrewind:go", year, lat, lon, zoom }`, `{
 - [AGENTS.md](AGENTS.md) and [skills/worldrewind-embed/SKILL.md](skills/worldrewind-embed/SKILL.md): step by step
 - https://worldrewind.com/llms.txt: the whole site in short
 - MCP server for AI assistants: https://worldrewind.com/mcp (see https://worldrewind.com/claude)
+
+## The history globe and maps in Claude
+
+[claude-plugin/](claude-plugin/) is a plugin for Claude: the WorldRewind connector (free, read only, no sign-in) and two
+skills. In Claude Code:
+
+```
+/plugin marketplace add patrickfreyer/worldrewind-embed
+/plugin install worldrewind@worldrewind
+```
+
+In Claude, ChatGPT and other apps that take remote MCP servers, add `https://worldrewind.com/mcp`.
 
 ## Use and credit
 

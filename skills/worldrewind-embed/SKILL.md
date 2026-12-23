@@ -25,7 +25,7 @@ it. Full docs: https://worldrewind.com/developers.md
    5 a country), `story` (a story id), `map` (a map slug such as `europe-1914`, which turns and zooms to that map in
    its years), `timeline="off"`, `height` (default `520px`). It fills its container's width.
 3. Find ids instead of guessing them:
-   - stories: `GET https://worldrewind.com/.well-known/search?q=<words>` returns Markdown with story ids
+   - stories: `GET https://worldrewind.com/search.md?q=<words>` returns Markdown with story ids
    - maps: `GET https://worldrewind.com/maps.json` lists every map (`slug`, `title`, `year`, `region`, `image`)
 4. To steer it from the page: `el.go({ year, lat, lon, zoom })`, `el.open(storyId)`, `el.close()`, or change an
    attribute. Listen for `worldrewind-story` (detail: id, title, place, start, end, lat, lon, summary, url),
