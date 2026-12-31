@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "worldrewind": { "type": "http", "url": "https://worldrewind.com/mcp" }
+  }
+}

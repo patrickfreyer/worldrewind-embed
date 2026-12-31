@@ -6,7 +6,7 @@ Follow [skills/worldrewind-embed/SKILL.md](skills/worldrewind-embed/SKILL.md). I
 1. Add `<script src="https://worldrewind.com/widget.js" defer></script>` once.
 2. Add `<world-rewind year="…" lat="…" lon="…" zoom="…"><a href="https://worldrewind.com/?y=…&ll=…,…">… on WorldRewind</a></world-rewind>`
    where the globe should go. Keep the link: it is the credit.
-3. Look up story ids with `https://worldrewind.com/.well-known/search?q=<words>` and map slugs in
+3. Look up story ids with `https://worldrewind.com/search.md?q=<words>` and map slugs in
    `https://worldrewind.com/maps.json`. Do not invent ids.
 4. Check the page at phone and desktop widths.
 
